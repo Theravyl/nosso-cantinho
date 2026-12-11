@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e8e5">
+  <meta name="description" content="Um cantinho só nosso.">
+  <title>Nosso cantinho ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-heart">♥</span> nosso cantinho</a>
+    <nav>
+      <a href="#memorias">Memórias</a>
+      <a href="#cartinhas">Cartinhas</a>
+      <a href="#juntos">Juntos</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" id="menuToggle">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">UM PEQUENO UNIVERSO DE DUAS PESSOAS</p>
+        <h1>Tem lugares que<br>cabem <em>em um abraço.</em></h1>
+        <p class="hero-text">E esse aqui é um deles. Um cantinho para guardar lembranças, deixar carinho e inventar pequenas bobagens juntos.</p>
+        <a class="button" href="#memorias">Entrar no nosso cantinho <span>↗</span></a>
+        <p class="handwritten hero-note">feito com carinho, só pra nós ♡</p>
+      </div>
+      <div class="hero-art">
+        <div class="sun"></div>
+        <div class="photo-stack">
+          <div class="polaroid tilt-left">
+            <div class="photo-placeholder"><span>♡</span><small>um espaço para<br>uma foto de vocês</small></div>
+            <p>meu lugar favorito</p>
+          </div>
+          <div class="sticker">juntos<br>é melhor ✿</div>
+          <span class="doodle doodle-one">✳</span><span class="doodle doodle-two">♡</span>
+        </div>
+      </div>
+      <div class="hero-bottom">DESLIZE DEVAGAR <span>↓</span></div>
+    </section>
+
+    <section class="counter-section section-wrap" id="memorias">
+      <div class="section-heading">
+        <p class="eyebrow">O TEMPO É NOSSO</p>
+        <h2>Desde que a nossa<br><em>história começou.</em></h2>
+        <p>Alguns dias são só números. Outros viram lembranças.</p>
+      </div>
+      <div class="counter-card">
+        <div class="counter-top"><span>♡ nosso tempo</span><span class="tiny-flower">✿</span></div>
+        <div class="counter-grid">
+          <div><strong id="days">0</strong><span>dias</span></div>
+          <div><strong id="hours">00</strong><span>horas</span></div>
+          <div><strong id="minutes">00</strong><span>minutos</span></div>
+          <div><strong id="seconds">00</strong><span>segundos</span></div>
+        </div>
+        <p class="counter-caption" id="counterCaption">Cada instante merece ser guardado.</p>
+        <label class="date-setting">Data especial <input type="date" id="startDate"></label>
+      </div>
+    </section>
+
+    <section class="letters-section section-wrap" id="cartinhas">
+      <div class="section-heading centered">
+        <p class="eyebrow">PALAVRAS QUE FICAM</p>
+        <h2>Correio <em>do coração.</em></h2>
+        <p>Cartinhas pequenas para sentimentos grandes.</p>
+      </div>
+      <div class="letter-layout">
+        <div class="letter-intro">
+          <div class="envelope-art">✉</div>
+          <h3>Uma cartinha<br>esperando por vocês.</h3>
+          <p>Escrevam algo que gostariam de guardar. Pode ser uma declaração, uma memória ou uma bobagem que só vocês entendem.</p>
+          <span class="handwritten">com amor, sempre que der ♡</span>
+        </div>
+        <div class="letter-editor">
+          <label for="letterTitle">Título da cartinha</label>
+          <input id="letterTitle" maxlength="70" placeholder="Uma coisa que eu queria te dizer...">
+          <label for="letterBody">Sua mensagem</label>
+          <textarea id="letterBody" rows="5" maxlength="1200" placeholder="Escreva com calma. Não precisa ser perfeito."></textarea>
+          <div class="editor-bottom"><span id="letterCount">0/1200</span><button class="button" id="saveLetter">Guardar cartinha ♡</button></div>
+          <p class="local-note">As cartinhas ficam salvas neste navegador.</p>
+        </div>
+      </div>
+      <div class="saved-letters" id="savedLetters"></div>
+    </section>
+
+    <section class="together-section section-wrap" id="juntos">
+      <div class="section-heading">
+        <p class="eyebrow">UM POUCO DE DIVERSÃO</p>
+        <h2>Coisas para fazer <em>juntinhos.</em></h2>
+        <p>Porque carinho também é rir de perguntas idiotas.</p>
+      </div>
+      <div class="activity-grid">
+        <article class="activity-card question-card">
+          <div class="card-icon">❀</div><p class="eyebrow">PERGUNTA ALEATÓRIA</p>
+          <h3 id="questionText">Qual seria nosso passeio perfeito se dinheiro não fosse problema?</h3>
+          <button class="text-button" id="newQuestion">Outra pergunta ↗</button>
+        </article>
+        <article class="activity-card game-card">
+          <div class="card-icon">♡</div><p class="eyebrow">JOGUINHO</p>
+          <h3>Encontre os pares</h3>
+          <p>Vire as cartinhas e encontre os símbolos iguais.</p>
+          <div class="memory-game" id="memoryGame"></div>
+          <div class="game-status" id="gameStatus">0 de 6 pares encontrados</div>
+          <button class="text-button" id="restartGame">Jogar novamente ↗</button>
+        </article>
+        <article class="activity-card playlist-card">
+          <div class="card-icon">♫</div><p class="eyebrow">NOSSA TRILHA SONORA</p>
+          <h3>Uma música que lembra a gente.</h3>
+          <p>Adicionem o link de uma playlist ou música para deixar aqui.</p>
+          <label for="playlistUrl">Link do Spotify ou YouTube</label>
+          <input id="playlistUrl" type="url" placeholder="https://open.spotify.com/...">
+          <button class="button button-small" id="savePlaylist">Salvar playlist</button>
+          <a id="playlistLink" class="playlist-link hidden" target="_blank" rel="noopener">Abrir nossa playlist ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wall-section section-wrap" id="mural">
+      <div class="section-heading centered">
+        <p class="eyebrow">UM BILHETINHO DE CADA VEZ</p>
+        <h2>Mural de <em>recadinhos.</em></h2>
+        <p>Deixe uma frase, uma lembrança ou um “estou com saudade”.</p>
+      </div>
+      <div class="wall-compose">
+        <input id="noteInput" maxlength="180" placeholder="Escreva um recadinho...">
+        <button class="button" id="addNote">Fixar no mural +</button>
+      </div>
+      <div class="note-wall" id="noteWall"></div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-heart">♡</div>
+      <p class="eyebrow">E POR ENQUANTO, É ISSO</p>
+      <h2>Que a gente nunca<br>perca a <em>delicadeza.</em></h2>
+      <p class="handwritten">um cantinho pequeno, um carinho imenso.</p>
+    </section>
+  </main>
+
+  <footer><span>feito com carinho ♡</span><span>nosso cantinho · <span id="year"></span></span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
